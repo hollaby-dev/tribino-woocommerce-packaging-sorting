@@ -1,0 +1,695 @@
+{
+  "format": 1,
+  "rulesFormat": 1,
+  "obligation": "emballage-etiquette",
+  "sourceHash": "3aa953f9df97e574b42b8d745f4e3128089887bc130896f128850b213c89813c",
+  "rules": [
+    {
+      "id": "eu-ppwr-12-etiquette",
+      "version": 1,
+      "obligation": "emballage-etiquette",
+      "jurisdiction": "EU",
+      "base": "destination",
+      "channels": [
+        "online"
+      ],
+      "validFrom": "2028-08-12",
+      "validTo": null,
+      "selection": {
+        "all": [
+          {
+            "attribute": "packaging",
+            "values": [
+              true
+            ]
+          }
+        ],
+        "exclude": [
+          {
+            "attribute": "packaging_deposit_return",
+            "values": [
+              true
+            ]
+          }
+        ]
+      },
+      "countries": [
+        "AT",
+        "BE",
+        "BG",
+        "HR",
+        "CY",
+        "CZ",
+        "DK",
+        "EE",
+        "FI",
+        "FR",
+        "DE",
+        "GR",
+        "HU",
+        "IE",
+        "IT",
+        "LV",
+        "LT",
+        "LU",
+        "MT",
+        "NL",
+        "PL",
+        "PT",
+        "RO",
+        "SK",
+        "SI",
+        "ES",
+        "SE"
+      ],
+      "productData": [
+        {
+          "attribute": "packaging",
+          "type": "boolean",
+          "required": true,
+          "source": "merchant"
+        },
+        {
+          "attribute": "packaging_components",
+          "type": "list",
+          "required": false,
+          "source": "manufacturer"
+        },
+        {
+          "attribute": "packaging_deposit_return",
+          "type": "boolean",
+          "required": false,
+          "source": "merchant"
+        },
+        {
+          "attribute": "packaging_compostable",
+          "type": "boolean",
+          "required": false,
+          "source": "manufacturer"
+        }
+      ],
+      "conditions": [
+        {
+          "id": "composants-requis",
+          "then": [
+            {
+              "attribute": "packaging_components",
+              "minItems": 1
+            }
+          ],
+          "severity": "refuse"
+        }
+      ],
+      "display": {
+        "placements": [
+          "product_page"
+        ],
+        "textRef": "emballage-bloc-tri",
+        "languages": {
+          "byCountry": {
+            "AT": {
+              "languages": [
+                "de"
+              ],
+              "choice": "all"
+            },
+            "BE": {
+              "languages": [
+                "fr",
+                "nl",
+                "de"
+              ],
+              "choice": "all"
+            },
+            "BG": {
+              "languages": [
+                "bg"
+              ],
+              "choice": "all"
+            },
+            "HR": {
+              "languages": [
+                "hr"
+              ],
+              "choice": "all"
+            },
+            "CY": {
+              "languages": [
+                "el"
+              ],
+              "choice": "all"
+            },
+            "CZ": {
+              "languages": [
+                "cs"
+              ],
+              "choice": "all"
+            },
+            "DK": {
+              "languages": [
+                "da"
+              ],
+              "choice": "all"
+            },
+            "EE": {
+              "languages": [
+                "et"
+              ],
+              "choice": "all"
+            },
+            "FI": {
+              "languages": [
+                "fi",
+                "sv"
+              ],
+              "choice": "all"
+            },
+            "FR": {
+              "languages": [
+                "fr"
+              ],
+              "choice": "all"
+            },
+            "DE": {
+              "languages": [
+                "de"
+              ],
+              "choice": "all"
+            },
+            "GR": {
+              "languages": [
+                "el"
+              ],
+              "choice": "all"
+            },
+            "HU": {
+              "languages": [
+                "hu"
+              ],
+              "choice": "all"
+            },
+            "IE": {
+              "languages": [
+                "en"
+              ],
+              "choice": "all"
+            },
+            "IT": {
+              "languages": [
+                "it"
+              ],
+              "choice": "all"
+            },
+            "LV": {
+              "languages": [
+                "lv"
+              ],
+              "choice": "all"
+            },
+            "LT": {
+              "languages": [
+                "lt"
+              ],
+              "choice": "all"
+            },
+            "LU": {
+              "languages": [
+                "de",
+                "fr"
+              ],
+              "choice": "one"
+            },
+            "MT": {
+              "languages": [
+                "mt",
+                "en"
+              ],
+              "choice": "all"
+            },
+            "NL": {
+              "languages": [
+                "nl"
+              ],
+              "choice": "all"
+            },
+            "PL": {
+              "languages": [
+                "pl"
+              ],
+              "choice": "all"
+            },
+            "PT": {
+              "languages": [
+                "pt"
+              ],
+              "choice": "all"
+            },
+            "RO": {
+              "languages": [
+                "ro"
+              ],
+              "choice": "all"
+            },
+            "SK": {
+              "languages": [
+                "sk"
+              ],
+              "choice": "all"
+            },
+            "SI": {
+              "languages": [
+                "sl"
+              ],
+              "choice": "all"
+            },
+            "ES": {
+              "languages": [
+                "es"
+              ],
+              "choice": "all"
+            },
+            "SE": {
+              "languages": [
+                "sv"
+              ],
+              "choice": "all"
+            }
+          }
+        }
+      },
+      "meta": {
+        "status": "planned",
+        "proof": "P",
+        "source": "https://eur-lex.europa.eu/eli/reg/2025/40/oj",
+        "verifiedOn": "2026-12-01",
+        "extraSources": [
+          "https://publications.europa.eu/resource/celex/32025R0040"
+        ],
+        "trigger": {
+          "act": "decision d'execution de l'art. 12(6) du reglement (UE) 2025/40 (etiquette harmonisee), initiative 19243, Ares(2026)8548456",
+          "calculation": "max(2028-08-12, entree en vigueur de l'acte + 24 mois), art. 12(1)",
+          "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/19243_en"
+        }
+      }
+    },
+    {
+      "id": "eu-ppwr-12-reutilisable",
+      "version": 1,
+      "obligation": "emballage-etiquette",
+      "jurisdiction": "EU",
+      "base": "destination",
+      "channels": [
+        "online"
+      ],
+      "validFrom": "2029-02-12",
+      "validTo": null,
+      "selection": {
+        "all": [
+          {
+            "attribute": "packaging_reusable",
+            "values": [
+              true
+            ]
+          }
+        ],
+        "exclude": [
+          {
+            "attribute": "packaging_open_loop_no_operator",
+            "values": [
+              true
+            ]
+          }
+        ]
+      },
+      "countries": [
+        "AT",
+        "BE",
+        "BG",
+        "HR",
+        "CY",
+        "CZ",
+        "DK",
+        "EE",
+        "FI",
+        "FR",
+        "DE",
+        "GR",
+        "HU",
+        "IE",
+        "IT",
+        "LV",
+        "LT",
+        "LU",
+        "MT",
+        "NL",
+        "PL",
+        "PT",
+        "RO",
+        "SK",
+        "SI",
+        "ES",
+        "SE"
+      ],
+      "productData": [
+        {
+          "attribute": "packaging_reusable",
+          "type": "boolean",
+          "required": false,
+          "source": "manufacturer"
+        },
+        {
+          "attribute": "packaging_open_loop_no_operator",
+          "type": "boolean",
+          "required": false,
+          "source": "manufacturer"
+        },
+        {
+          "attribute": "packaging_reuse_data_carrier",
+          "type": "url",
+          "required": false,
+          "source": "manufacturer"
+        }
+      ],
+      "conditions": [
+        {
+          "id": "support-reemploi",
+          "then": [
+            {
+              "attribute": "packaging_reuse_data_carrier",
+              "minItems": 1
+            }
+          ],
+          "severity": "warn"
+        }
+      ],
+      "display": {
+        "placements": [
+          "product_page"
+        ],
+        "textRef": "emballage-bloc-reutilisable",
+        "languages": {
+          "byCountry": {
+            "AT": {
+              "languages": [
+                "de"
+              ],
+              "choice": "all"
+            },
+            "BE": {
+              "languages": [
+                "fr",
+                "nl",
+                "de"
+              ],
+              "choice": "all"
+            },
+            "BG": {
+              "languages": [
+                "bg"
+              ],
+              "choice": "all"
+            },
+            "HR": {
+              "languages": [
+                "hr"
+              ],
+              "choice": "all"
+            },
+            "CY": {
+              "languages": [
+                "el"
+              ],
+              "choice": "all"
+            },
+            "CZ": {
+              "languages": [
+                "cs"
+              ],
+              "choice": "all"
+            },
+            "DK": {
+              "languages": [
+                "da"
+              ],
+              "choice": "all"
+            },
+            "EE": {
+              "languages": [
+                "et"
+              ],
+              "choice": "all"
+            },
+            "FI": {
+              "languages": [
+                "fi",
+                "sv"
+              ],
+              "choice": "all"
+            },
+            "FR": {
+              "languages": [
+                "fr"
+              ],
+              "choice": "all"
+            },
+            "DE": {
+              "languages": [
+                "de"
+              ],
+              "choice": "all"
+            },
+            "GR": {
+              "languages": [
+                "el"
+              ],
+              "choice": "all"
+            },
+            "HU": {
+              "languages": [
+                "hu"
+              ],
+              "choice": "all"
+            },
+            "IE": {
+              "languages": [
+                "en"
+              ],
+              "choice": "all"
+            },
+            "IT": {
+              "languages": [
+                "it"
+              ],
+              "choice": "all"
+            },
+            "LV": {
+              "languages": [
+                "lv"
+              ],
+              "choice": "all"
+            },
+            "LT": {
+              "languages": [
+                "lt"
+              ],
+              "choice": "all"
+            },
+            "LU": {
+              "languages": [
+                "de",
+                "fr"
+              ],
+              "choice": "one"
+            },
+            "MT": {
+              "languages": [
+                "mt",
+                "en"
+              ],
+              "choice": "all"
+            },
+            "NL": {
+              "languages": [
+                "nl"
+              ],
+              "choice": "all"
+            },
+            "PL": {
+              "languages": [
+                "pl"
+              ],
+              "choice": "all"
+            },
+            "PT": {
+              "languages": [
+                "pt"
+              ],
+              "choice": "all"
+            },
+            "RO": {
+              "languages": [
+                "ro"
+              ],
+              "choice": "all"
+            },
+            "SK": {
+              "languages": [
+                "sk"
+              ],
+              "choice": "all"
+            },
+            "SI": {
+              "languages": [
+                "sl"
+              ],
+              "choice": "all"
+            },
+            "ES": {
+              "languages": [
+                "es"
+              ],
+              "choice": "all"
+            },
+            "SE": {
+              "languages": [
+                "sv"
+              ],
+              "choice": "all"
+            }
+          }
+        }
+      },
+      "meta": {
+        "status": "planned",
+        "proof": "P",
+        "source": "https://eur-lex.europa.eu/eli/reg/2025/40/oj",
+        "verifiedOn": "2026-12-01",
+        "extraSources": [
+          "https://publications.europa.eu/resource/celex/32025R0040"
+        ],
+        "trigger": {
+          "act": "decision d'execution de l'art. 12(6) du reglement (UE) 2025/40 (etiquette harmonisee), initiative 19243, Ares(2026)8548456",
+          "calculation": "max(2029-02-12, entree en vigueur de l'acte + 30 mois), art. 12(2)",
+          "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/19243_en"
+        }
+      }
+    },
+    {
+      "id": "fr-triman-infotri",
+      "version": 1,
+      "obligation": "emballage-etiquette",
+      "jurisdiction": "FR",
+      "base": "destination",
+      "channels": [
+        "online"
+      ],
+      "validFrom": "2022-01-01",
+      "validTo": null,
+      "selection": {
+        "all": [
+          {
+            "attribute": "packaging",
+            "values": [
+              true
+            ]
+          }
+        ],
+        "exclude": [
+          {
+            "attribute": "packaging_glass_beverage",
+            "values": [
+              true
+            ]
+          }
+        ]
+      },
+      "productData": [
+        {
+          "attribute": "packaging",
+          "type": "boolean",
+          "required": true,
+          "source": "merchant"
+        },
+        {
+          "attribute": "packaging_glass_beverage",
+          "type": "boolean",
+          "required": false,
+          "source": "merchant"
+        },
+        {
+          "attribute": "packaging_fr_info_tri",
+          "type": "list",
+          "required": false,
+          "source": "manufacturer"
+        }
+      ],
+      "conditions": [
+        {
+          "id": "info-tri-recopiee",
+          "then": [
+            {
+              "attribute": "packaging_fr_info_tri",
+              "minItems": 1
+            }
+          ],
+          "severity": "refuse"
+        }
+      ],
+      "display": {
+        "placements": [
+          "product_page"
+        ],
+        "textRef": "emballage-fr-info-tri",
+        "languages": {
+          "byCountry": {
+            "FR": {
+              "languages": [
+                "fr"
+              ],
+              "choice": "all"
+            }
+          }
+        }
+      },
+      "meta": {
+        "status": "active",
+        "proof": "P",
+        "source": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000041556010",
+        "verifiedOn": "2026-12-01",
+        "extraSources": [
+          "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000043746531",
+          "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000046011601",
+          "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000043718414",
+          "https://www.citeo.com/communication-responsable/info-tri/"
+        ]
+      }
+    }
+  ],
+  "templates": [],
+  "pending": [],
+  "texts": {
+    "emballage-bloc-reutilisable": {
+      "en": "Reusable packaging",
+      "de": "Mehrwegverpackung",
+      "nl": "Herbruikbare verpakking",
+      "sv": "Återanvändbar förpackning",
+      "fr": "Emballage réutilisable"
+    },
+    "emballage-bloc-tri": {
+      "en": "Packaging and sorting",
+      "de": "Verpackung und Entsorgung",
+      "nl": "Verpakking en sorteren",
+      "sv": "Förpackning och sortering",
+      "fr": "Emballage et tri"
+    },
+    "emballage-fr-info-tri": {
+      "en": "Info-tri: how to sort the packaging",
+      "de": "Info-tri: Trennhinweise zur Verpackung",
+      "nl": "Info-tri: sorteerinstructies voor de verpakking",
+      "sv": "Info-tri: sorteringsanvisningar för förpackningen",
+      "fr": "Info-tri : consignes de tri de l'emballage"
+    }
+  },
+  "containers": {},
+  "hash": "167f415723968a70b9492b603499f91fecd29fe203d15169295afb92535af311"
+}

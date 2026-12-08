@@ -1,0 +1,31 @@
+{
+  "name": "hollaby-dev/tribino-woocommerce-packaging-sorting",
+  "description": "Describe each packaging once, then show customers in France how to sort it on the product page, with the Info-tri copied from your packaging.",
+  "type": "wordpress-plugin",
+  "keywords": [
+    "packaging",
+    "recycling",
+    "info-tri",
+    "ppwr",
+    "woocommerce",
+    "wordpress"
+  ],
+  "homepage": "https://hollaby.com/tribino/",
+  "license": "GPL-2.0-or-later",
+  "authors": [
+    {
+      "name": "Hollaby",
+      "homepage": "https://hollaby.com/",
+      "email": "tribino@hollaby.com"
+    }
+  ],
+  "support": {
+    "email": "tribino@hollaby.com",
+    "docs": "https://hollaby.com/tribino/",
+    "source": "https://github.com/hollaby-dev/tribino-woocommerce-packaging-sorting"
+  },
+  "require": {
+    "php": ">=7.4",
+    "composer/installers": "^1.0 || ^2.0"
+  }
+}
