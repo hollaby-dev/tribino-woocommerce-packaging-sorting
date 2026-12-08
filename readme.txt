@@ -1,5 +1,5 @@
 === Tribino: Packaging Sorting Info for WooCommerce ===
-Contributors: hollaby
+Contributors: hollabydev
 Tags: packaging, recycling, info-tri, ppwr, woocommerce
 Requires at least: 7.0
 Tested up to: 7.1
@@ -40,7 +40,7 @@ Each screen of the plugin has a "Help and documentation" link. An optional "Comp
 
 = Tribino Pro =
 
-Tribino Pro is for stores with many products: it assigns a packaging to a whole catalogue in a few clicks and exports every packaging part. It is sold on https://hollaby.com/tribino/ with e-mail support.
+Tribino Pro is for stores with many products: it assigns a packaging to a whole catalogue in a few clicks and exports every packaging part. It will be sold on https://hollaby.com/tribino/ with e-mail support.
 
 * Bulk action "Set packaging template" in the products list
 * One-click update of the products that are still on an old version of a template
