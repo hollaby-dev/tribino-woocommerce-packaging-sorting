@@ -4,6 +4,31 @@ Describe each packaging once, then show customers in France how to sort it on th
 
 This is the free edition of [Tribino](https://hollaby.com/tribino/), the WooCommerce plugin by [Hollaby](https://hollaby.com/), exactly as it is packaged for each release.
 
+[En français](#en-français) · [Auf Deutsch](#auf-deutsch)
+
+## En français
+
+La version gratuite de Tribino affiche l'Info-tri de vos emballages sur la fiche produit de votre boutique WooCommerce, pour les clients livrés en France, après le bouton d'ajout au panier et à part de votre description.
+
+Vous décrivez chaque emballage une fois, élément par élément, avec son matériau et la ligne Info-tri imprimée dessus, recopiée telle quelle : Tribino n'écrit aucune consigne de tri à votre place. Le colis aussi : jusqu'à trois cartons ou sachets d'expédition, choisis selon le poids, avec leurs lignes sous "Votre colis". La loi demande l'Info-tri sur l'emballage lui-même ; l'afficher sur la fiche produit est un choix. Ce que voient vos clients est en français ; l'administration du plugin est en anglais et en allemand.
+
+* [Info-tri en boutique en ligne](https://hollaby.com/tribino/fr/info-tri-boutique-en-ligne/)
+* [Date de l'étiquette PPWR](https://hollaby.com/tribino/fr/etiquette-ppwr-date/)
+* [Aide](https://hollaby.com/tribino/fr/help/)
+
+Questions : tribino@hollaby.com.
+
+## Auf Deutsch
+
+Die kostenlose Ausgabe von Tribino zeigt Kunden mit Lieferung nach Frankreich das Info-tri Ihrer Verpackungen auf der Produktseite Ihres WooCommerce-Shops. Sie beschreiben jede Verpackung einmal, Teil für Teil, mit Material und der aufgedruckten Info-tri-Zeile.
+
+Für die EU-Kennzeichnung nach Artikel 12 der PPWR gibt es noch kein Datum: Das Plugin zeigt dafür nichts, bis ein Update Datum und Wortlaut bringt. Die Verwaltung ist auf Deutsch und Englisch.
+
+* [Datum der PPWR-Kennzeichnung](https://hollaby.com/tribino/de/ppwr-kennzeichnung-datum/)
+* [Hilfe](https://hollaby.com/tribino/de/help/)
+
+Fragen: tribino@hollaby.com, wir antworten auf Deutsch.
+
 ## What it does
 
 Your products ship in a handful of packagings. Tribino lets you describe each one once, part by part, and shows your customers how to sort it before they buy.
